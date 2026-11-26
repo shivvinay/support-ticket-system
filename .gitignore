@@ -2,6 +2,10 @@
 
 # dependencies
 /node_modules
+.env
+.env.*
+!.env.example
+.next
 /.pnp
 .pnp.*
 .yarn/*
@@ -39,3 +43,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+backend/node_modules
+backend/.env

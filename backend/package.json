@@ -1,0 +1,25 @@
+{
+  "name": "support-ticket-backend",
+  "version": "1.0.0",
+  "description": "Support Ticket Management System Backend",
+  "main": "server.js",
+  "scripts": {
+  "dev": "nodemon server.js",
+  "start": "node server.js",
+  "create-admin": "node scripts/createAdmin.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1"
+  }
+}
